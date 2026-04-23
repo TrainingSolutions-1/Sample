@@ -1,2 +1,4 @@
  
  welcome to git commands on windows platform.
+
+ This is my second line in 1.txt file
